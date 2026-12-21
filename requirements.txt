@@ -1,0 +1,7 @@
+google-genai
+huggingface-hub
+kagglehub
+numpy
+pandas
+requests
+scikit-learn

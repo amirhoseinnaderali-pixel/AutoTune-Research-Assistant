@@ -13,7 +13,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 # Gemini API configuration
-API_KEY = "AIzaSyD4-OYglZP9aqgtvLiJ5zLdWWmWMYMWENQ"
+API_KEY = os.getenv("GEMINI_API_KEY")
 MODEL_NAME = "gemini-2.0-flash"
 
 # Initialize Gemini client

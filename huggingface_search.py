@@ -1,4 +1,3 @@
-from cgitb import small
 import logging
 import json
 import time
@@ -647,7 +646,7 @@ def login_huggingface():
     """Login to HuggingFace Hub using environment variable.
     Set HUGGINGFACE_TOKEN in your environment to enable login.
     """
-    token = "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"
+    token = os.getenv("HUGGINGFACE_TOKEN")
     if not token:
         logger.info("HUGGINGFACE_TOKEN not set; skipping HuggingFace login.")
         return

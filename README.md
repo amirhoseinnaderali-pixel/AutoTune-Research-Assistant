@@ -1,4 +1,4 @@
-# 🚀 AutoTune Research Assistant
+# AutoTune Research Assistant
 
 <div align="center">
 
@@ -61,6 +61,7 @@ pip install google-generativeai huggingface-hub requests pandas scikit-learn num
 from main import FineTuningAgent
 
 # Initialize the assistant
+from main import FineTuningAgent
 agent = FineTuningAgent()
 
 # Start interactive session
@@ -91,8 +92,8 @@ agent.start_conversation()
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/yourusername/autotune-research-assistant.git
-cd autotune-research-assistant
+git clone https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant.git
+cd AutoTune-Research-Assistant
 ```
 
 ### Install Dependencies
@@ -100,7 +101,7 @@ cd autotune-research-assistant
 pip install -r requirements.txt
 ```
 
-### Set Up API Keys
+### Configure access
 ```bash
 # Set your Gemini API key
 export GEMINI_API_KEY="your_gemini_api_key_here"
@@ -109,22 +110,27 @@ export GEMINI_API_KEY="your_gemini_api_key_here"
 export HUGGINGFACE_TOKEN="your_hf_token_here"
 ```
 
+Run `python main.py` after configuration. Keep credentials outside the repository.
+
 ## 📚 Usage Examples
 
 ### 1. Text Classification Project
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I need a model for sentiment analysis on social media posts"
 ```
 
 ### 2. Code Generation Task
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I want to fine-tune a model for Python code completion"
 ```
 
 ### 3. Multilingual Translation
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I need a model for English to Persian translation"
 ```
@@ -242,7 +248,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ for the AI Research Community**
 
-[⭐ Star this repo](https://github.com/yourusername/autotune-research-assistant) • [🐛 Report Bug](https://github.com/yourusername/autotune-research-assistant/issues) • [💡 Request Feature](https://github.com/yourusername/autotune-research-assistant/issues)
+[⭐ Star this repo](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant) • [🐛 Report Bug](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant/issues) • [💡 Request Feature](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant/issues)
 
 </div>
 
@@ -262,6 +268,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### نحوه استفاده:
 ```python
+from main import FineTuningAgent
 from main import FineTuningAgent
 agent = FineTuningAgent()
 agent.start_conversation()
