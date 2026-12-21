@@ -1,4 +1,4 @@
-# 🚀 AutoTune Research Assistant
+# AutoTune Research Assistant
 
 <div align="center">
 
@@ -91,8 +91,8 @@ agent.start_conversation()
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/yourusername/autotune-research-assistant.git
-cd autotune-research-assistant
+git clone https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant.git
+cd AutoTune-Research-Assistant
 ```
 
 ### Install Dependencies
@@ -242,7 +242,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ for the AI Research Community**
 
-[⭐ Star this repo](https://github.com/yourusername/autotune-research-assistant) • [🐛 Report Bug](https://github.com/yourusername/autotune-research-assistant/issues) • [💡 Request Feature](https://github.com/yourusername/autotune-research-assistant/issues)
+[⭐ Star this repo](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant) • [🐛 Report Bug](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant/issues) • [💡 Request Feature](https://github.com/amirhoseinnaderali-pixel/AutoTune-Research-Assistant/issues)
 
 </div>
 
