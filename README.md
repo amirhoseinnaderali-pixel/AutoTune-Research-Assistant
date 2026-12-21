@@ -61,6 +61,7 @@ pip install google-generativeai huggingface-hub requests pandas scikit-learn num
 from main import FineTuningAgent
 
 # Initialize the assistant
+from main import FineTuningAgent
 agent = FineTuningAgent()
 
 # Start interactive session
@@ -100,7 +101,7 @@ cd AutoTune-Research-Assistant
 pip install -r requirements.txt
 ```
 
-### Set Up API Keys
+### Configure access
 ```bash
 # Set your Gemini API key
 export GEMINI_API_KEY="your_gemini_api_key_here"
@@ -109,22 +110,27 @@ export GEMINI_API_KEY="your_gemini_api_key_here"
 export HUGGINGFACE_TOKEN="your_hf_token_here"
 ```
 
+Run `python main.py` after configuration. Keep credentials outside the repository.
+
 ## 📚 Usage Examples
 
 ### 1. Text Classification Project
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I need a model for sentiment analysis on social media posts"
 ```
 
 ### 2. Code Generation Task
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I want to fine-tune a model for Python code completion"
 ```
 
 ### 3. Multilingual Translation
 ```python
+from main import FineTuningAgent
 agent = FineTuningAgent()
 # Tell the agent: "I need a model for English to Persian translation"
 ```
@@ -262,6 +268,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### نحوه استفاده:
 ```python
+from main import FineTuningAgent
 from main import FineTuningAgent
 agent = FineTuningAgent()
 agent.start_conversation()

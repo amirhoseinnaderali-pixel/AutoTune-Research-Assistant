@@ -366,8 +366,6 @@ def answer_k(task):
 
 
     # Set Kaggle credentials using environment variables
-  #  os.environ['KAGGLE_USERNAME'] = "amirhoseinnaderali"
-   # os.environ['KAGGLE_KEY'] = "f734d61ab06d8107a7a8b146c34928c6"
 
     # You can verify login by making a simple API call with kaggle package (if installed)
     # Example: List your Kaggle datasets (if any)
